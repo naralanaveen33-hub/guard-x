@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-dmg/
+*.dmg
+*.app
+
+# Rust / Tauri
+src-tauri/target/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Logs & test artifacts
+*.log
+npm-debug.log*
+coverage/
